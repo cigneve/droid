@@ -1,3 +1,3 @@
 {pkgs,...}:{
-  environment.packages = with pkgs; [immich sftpgo];
+  environment.packages = with pkgs; [immich sftpgo helix git];
 }
